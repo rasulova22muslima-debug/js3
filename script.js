@@ -1,9 +1,13 @@
-var num = +prompt("Введите число")
-if (num == 1) {
-    alert("1 banana")
-} else if (num > 1) {
-    alert(num + " bananas")
+let num1 = prompt("Введите число:");
+let result1;
+if (num1 == 1) {
+  result1 = "1 banana";
+} else {
+  result1 = num1 + " bananas";
 }
+alert(result1);
+let answer= (num1 == 1) ? "1 banana" : num1 + " bananas";
+alert(answer);
 
 var num = +prompt("Введите число:");
 var sum = 0;
